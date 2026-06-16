@@ -34,6 +34,8 @@ I design, build and ship the entire stack alone — Move smart contracts, indexe
 | **Sui Overflow 2026** | Epoch Vesting — DeFi & Payments track |
 | **Walrus Session 4 · Agents World Cup** | Kairos · World Cup — live entry, memory that changes behaviour |
 | **MystenLabs/MemWal** | Docs feedback adopted upstream → [PR #270](https://github.com/MystenLabs/MemWal/pull/270) |
+| **MystenLabs/MemWal** | Proposed `forget` / `clearNamespace` / `list` delete API — design adopted, shipping in SDK + MCP (WALM-115) → [issue #258](https://github.com/MystenLabs/MemWal/issues/258) |
+| **MystenLabs/ts-sdks** | Codegen type-tag getters I proposed, merged into the official Sui TS SDK → [PR #1089](https://github.com/MystenLabs/ts-sdks/pull/1089) |
 
 ## Tech Stack
 
